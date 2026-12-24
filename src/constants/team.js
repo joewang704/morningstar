@@ -5,7 +5,7 @@ import nurzhan from "../images/team/Mr Nurzhan.webp";
 import jessica from "../images/team/Mrs Jessica.webp";
 import wynne from "../images/team/Ms Wynne.webp";
 import yang from "../images/team/yang.webp";
-import wang from "../images/team/wang.webp";
+import carol from "../images/team/Ms Carol.webp";
 import lily from "../images/team/Lily.webp";
 
 export const teamData = [
@@ -54,10 +54,10 @@ Huo has had many of her choreographies awarded top placements at competitions su
     },
     {
         id: 7,
-        name: "Milan Wang",
-        image: wang,
+        name: "Carol Chen",
+        image: carol,
         role: "Instructor",
-        intro: `Graduated from the Dance Dept. of the PLA Academy of Arts, China and joined the General Political Department Song and Dance Troupe after graduation. During sixteen years with the troupe, she toured many countries and regions, including the United State, Canada, Russian, German, and some countries in Asia and performed at many dancing events, galas, festivals and ceremonies. She has also been teaching and choreographing Chinese traditional and folk dances in various dance schools. Currently, she teaches Chinese traditional and folk dance at MSDA.`,
+        intro: `Carol (Sang) Chen began her dance training at an early age with the renowned Little Star Art Troupe, later graduating from Shanghai Dance School before earning her Bachelor’s degree in Ballet Pedagogy from the prestigious Beijing Dance Academy. She is an accomplished ballet dancer, choreographer, and educator with extensive professional performance experience and over a decade of pedagogical expertise. Carol has performed nationally and internationally with leading dance companies, including the National Ballet of China (NBC) and the Shanghai Ballet. Her stage repertoire spans classical masterworks such as Swan Lake, The Nutcracker, Don Quixote, The Red Detachment of Women, and The Butterfly Lovers, including touring internationally (such as the Shanghai Ballet’s grand production of Swan Lake in the Netherlands) and performing in the 2014 CCTV Spring Festival Gala. Throughout her competitive and performance career, she has won top accolades, including First Prize at the North China Dance Competition and Choreography & Performance awards at the Beijing Dance Academy Awards. She is a registered member of the Royal Academy of Dance (RAD) holding the RAD Intermediate Certificate, as well as a certified graded examination instructor (Levels 1–5) with the Beijing Dance Academy. She currently teaches ballet at MSDA.`,
     },
     {
         id: 8,
